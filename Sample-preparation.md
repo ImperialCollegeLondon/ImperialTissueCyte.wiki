@@ -4,7 +4,7 @@ The following details the steps taken to prepare a mouse brain sample for Tissue
 
 The mouse brain is excised from the mouse with a typical perfusion protocol using paraformaldahyde (PFA). The tissue is then stored in 2% PFA at 4°C for approximately 24 hours before being prepared for TissueCyte. If preparation is not done straight away, the sample is washed in PBS three times and stored in PBS at 4°C. 
 
-# Agarose embedding
+# Agarose embedding and cross-linking
 
 The sample is embedded in 4.5% agarose to help the tissue retain its shape and allow for consistent tissue sectioning with the microtome. 
 
@@ -12,7 +12,7 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 
 - Agarose (Sigma, Type 1, Catalog no. A6013 or A0169)
 - NaI04 (Sigma, Catalogue no. S1878)
-- Several 100mL of phosphate buffer (PB)
+- Several-hundred mL of phosphate buffer (PB)
 - Vacuum filter fitted with >0.2µm filter
 - Moulds (VWR, Catalogue no. 15160-215)
 - Cutting blade
@@ -36,6 +36,19 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 11. The oxidised agarose can now be stored for up to two weeks at 4°C
  * For convenience, it is best to divide the oxidised agarose into 10-15mL (enough for to embed a single mouse brain) amounts into separate containers as heating the agarose during embedding will activate all the agarose
 
+## Protocol for making borate buffer
+
+1. Prepare borate buffer by adding 19g borax and 3g boric acid to 1L of water
+2. Stir solution until substrate is completely dissolved and adjust pH to between 9.0-9.5 with 1N NaOH
+ * Borate buffer solution can be kept at room temperature for a long time
+
+## Protocol for making sodium borohydride - borate solution for cross-linking
+1. Heat 100mL of borate buffer (see above) to 40°C
+2. In a fume cupboard, add 0.2g NaBH4 to borate buffer
+3. Shield the bottle from light and stir for 15-30 minutes
+3. Stop stirring and leave in fume cupboard overnight with a loosely screwed lid
+ * Lid should be loose to prevent high pressure formation and bottle exploding
+
 ## Protocol for agarose embedding and cross-linking
 
 1. Place oxidised agarose (enough for the number of brains to embed, 10-15mL each) into a microwave and heat for 30 seconds
@@ -49,5 +62,26 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
  * If the brain is knocked over, quickly use the tweezers to stand it back up again before the agarose begins to cool
 7. Let the agarose cool (takes roughly half and hour) then gently tear the edges of the mould to easily remove the agarose block
  * As the agarose cools it should solidify and turn cloudy
-8. Place the block into a container and cover with NaBH4
+8. Place the block into a container and cover with sodium borohydride - borate solution
 9. Leave sample at 4°C for 24 hours or at room temperature for 2-3 hours before imaging
+
+# Mounting agarose block for imaging
+
+To keep the sample block fixed during imaging and sectioning, the block is attached to a magnetic slide which is fastened to a magnetic block inside a bath. The following steps can be used to prepare the magnetic slides and for attaching the block to the slides.
+
+## Protocol for creating magnetic slides
+
+1. Prepare the Epoxy glue which will be used to fasten the magnets to a microscope slide
+2. Place the microscope slide rough side down on a flat surface and spread two drops of Epoxy roughly 1cm apart on one end of the slide
+3. Take two small bar magnets and place them onto the Epoxy drops pressing to ensure they are flat and flush with the slide
+4. Take a bull clip and clamp the magnets into the slide
+5. Leave the slide to dry
+
+## Protocol for fastening agarose block to magnetic slide
+
+1. Remove the agarose sample from the sodium borohydride - borate solution and rinse with PB
+2. Dry the block with a tissue
+3. Apply superglue liberally to one rough end of the magnetic slide, above the position of the magnets
+ * The area of the superglue should be slightly larger than the face of the agarose block
+4. Gently press the agarose block with the cut cerebellum surface pointing up onto the superglued area
+5. Allow the superglue to dry for around 15 minutes
