@@ -12,7 +12,7 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 
 - Agarose (Sigma, Type 1, Catalog no. A6013 or A0169)
 - NaI04 (Sigma, Catalogue no. S1878)
-- Several-hundred mL of phosphate buffer (PB)
+- Phosphate buffer (PB)
 - Vacuum filter fitted with >0.2µm filter
 - Moulds (VWR, Catalogue no. 15160-215)
 - Cutting blade
@@ -35,6 +35,18 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 10. Open the vacuum filter and scrape the agarose into the mixing beaker then re-suspend with 50mL of PB
 11. The oxidised agarose can now be stored for up to two weeks at 4°C
  * For convenience, it is best to divide the oxidised agarose into 10-15mL (enough for to embed a single mouse brain) amounts into separate containers as heating the agarose during embedding will activate all the agarose
+
+## Materials for making sodium borohydride - borate solution
+
+- Borax (Na2B4O7 * 10 H2O; Sigma, Catalogue no. 221732, MW 381.37g/mol), 0.05M solution = 19g/L
+- Boric Acid (H3BO3, Sigma Catalogue no. B6768, MW 61.83g/mol), 0.05M = 3g/L
+- NaBH4 (Sigma Catalogue no. 452882, MW 37.83g/mol)
+- Foil
+- Phosphate buffer (PB)
+- Bar magnets (Indigo Instruments, Catalogue no. 44226-2.5)
+- Glass microscope slide (preferably with one side writing surface, rough)
+- Epoxy (Loctite 1365868)
+- Superglue (Loctite 1647358)
 
 ## Protocol for making borate buffer
 
