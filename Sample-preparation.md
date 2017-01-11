@@ -2,7 +2,7 @@ The following details the steps taken to prepare a mouse brain sample for Tissue
 
 # Perfusion
 
-The mouse brain is excised from the mouse with a typical perfusion protocol using paraformaldahyde (PFA). The tissue is then stored in 2% PFA at 4°C for approximately 24 hours before being prepared for TissueCyte. If preparation is not done straight away, the sample is washed in PBS three times and stored in PBS at 4°C. 
+The mouse brain is excised from the mouse after a perfusion protocol using paraformaldahyde (PFA). The tissue is then stored in 2% PFA at 4°C for approximately 24 hours before being prepared for TissueCyte. If preparation is not done straight away, the sample is washed in PBS three times and stored in PBS at 4°C. 
 
 # Agarose embedding and cross-linking
 
