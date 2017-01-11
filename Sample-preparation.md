@@ -11,7 +11,7 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 ## Materials for agarose embedding
 
 - Agarose (Sigma, Type 1, Catalog no. A6013 or A0169)
-- NaI04 (Sigma, Catalogue no. S1878)
+- NaIO4 (Sigma, Catalogue no. S1878)
 - Phosphate buffer (PB)
 - Vacuum filter fitted with >0.2µm filter
 - Moulds (VWR, Catalogue no. 15160-215)
