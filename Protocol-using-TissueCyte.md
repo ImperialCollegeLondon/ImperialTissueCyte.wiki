@@ -80,3 +80,17 @@ For some scans you may only require a single image to be taken for a single sect
 * In _Orchestrator_ there is a second window which contains a breakdown of the scan parameters in slightly more detail. Roughly in the middle of this window is a checkbox and file selection which allows you to choose the laser power V2 values that are required for each layer in a section. Check this and choose the CSV file. 
 * Back in the other window, make sure the V2 value is set back to the power needed for the first layer. Also ensure you move the objective back to the first layer.
 * You can now follow the remaining steps in the TissueCyte protocol. When you execute the scan, you should notice that the laser power changes according to the values that are entered into the CSV file.
+
+# Additional Notes
+
+The above protocol should cover everything which is needed to run TissueCyte. However, there are some caveats and drawbacks which should be noted and addressed according to the requirements of the scan.
+
+## Imaging with Particular Wavelengths
+
+During the protocol, it is suggested to use 780 nm wavelengths for the alignment and initial image acquisition. In most cases, this wavelength won't be used for the actual scan. Imaging GFP for example will require an excitation wavelength between 920-950 nm. For the Coherent Chameleon Ultra II laser installed for TissueCyte, along with other two-photon laser units, the power of the laser isn't consistent across the tuning range of the laser. Typically, the laser operates with a  peak power around 750-800 nm wavelengths with power decreasing to less than half the peak power towards the extreme ends of the tuning range. This can be problematic as far-red excitation wavelengths may have too low power to effectively stimulate fluorescence emission. The solution is to configure the scan using the wavelength of interest so you can tune the laser power and PMT voltage when viewing the fluorescence you intend to image. But complications can be introduced if fluorescence doesn't occur until deep into the brain. 
+
+A potential solution to this would be to inject your protein, virus, etc., into the cerebellum which you can use to tune the scan. When TissueCyte reaches your fluorescence region, everything should be correctly tuned to acquire the best image.
+
+## Obtaining Autofluorescence
+
+The benefits of having a multi-channel configuration with TissueCyte is the ability to spectrally separate emission wavelengths. The standard configuration of TissueCyte splits wavelengths >560 nm into channel 1, wavelengths 500-560 nm into channel 2, and wavelengths <500 nm into channel 3. A useful feature this enables is the ability to capture strong autofluorescence in a particular channel, separate from the channel which is used to capture emission from the fluorescence of interest. To take full advantage of this, the PMT voltages should be set appropriately for each channel such that you acquire the desired amount of autofluorescence in one channel whilst keeping the autofluorescence low on the channel you want to acquire fluorescence of interest. Post TissueCyte imaging, the autofluorescence channel can be used to conduct registration (segmenting the brain into different regions) which will allow fluorescence in other channels to be localised to particular brain regions.
