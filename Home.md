@@ -2,4 +2,10 @@
 
 ![TCimage](https://github.com/gm515/gm515.github.io/blob/master/Images/ChronosICT_Small.jpg)
 
-This wiki contains information about the TissueCyte 1000 imaging system, protocols we use to run our scans, information about making modifications to the system, and additional useful information. Use the links in the sidebar to the right.
+This wiki contains information about:
+* The TissueCyte 1000 imaging system,
+* Protocols we use to prepare and run our scans,
+* Information about making modifications to the system,
+* Additional useful information.
+
+Use the links in the sidebar to the right to navigate through the Wiki pages.
