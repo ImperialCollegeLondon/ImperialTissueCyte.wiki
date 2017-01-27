@@ -14,6 +14,8 @@ The first step in using TissueCyte is to load the sample into the system. At thi
 * Re-screw the 0.05” screws to tighten the clamp onto the blade then fasten the microtome arm back into the system. Do not over tighten any of the screws as this can also affect alignment.
 * Take the bath containing the sample and PB, and carefully place it onto the z-stage. Push the bath back until it hits the stopper (just a superglued slide on the z-stage) and tighten the screw on the left of the stage.
 
+![protocolimg1](gm515.github.io/TCsetup.jpg)
+
 ## Aligning Sample Position for Imaging
 
 Currently the sample sits completely outside any imaging range. It needs to be aligned in the x-y plane so the TissueCyte knows which area to image, but it also needs to be aligned in the z plane so the sample can be imaged at an appropriate depth and also for sectioning with the microtome. To help with this process, a simple GUI program has been written which calculates the required parameters for aligning the sample, which will be used in this section. However, manual steps without the GUI program will also be described as the alignment isn't too complicated, just a little more time consuming without the program.
