@@ -17,7 +17,9 @@ Emission light from the tissue is projected back through the objective, passes t
 * Channel 2, 500-560 nm, Green
 * Channel 3, <500 nm, Blue
 
-No filters are installed on the front of the PMTs, except for IR filters which block at laser light.
+No filters are installed on the front of the PMTs, except for IR filters which block out laser light.
+
+![TCoptics](https://github.com/gm515/gm515.github.io/blob/master/TCoptics.jpg)
 
 ## The imaging process
 
