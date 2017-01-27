@@ -2,11 +2,13 @@ In its default configuration, the TissueCyte system has emission split over thre
 
 The dichroic configuration means a vast range of wavelengths are collected. However, for numerous applications, there may be a need to further filter the wavelengths to reduce bleed-through effects or to only collect a narrow band of wavelengths. All three PMTs can be fitted with a filter to customise wavelengths collection. The active area of each PMT is less than 1 cm, so both 2" or 1" diameter filters can be used. Note that 1" filters are comparatively much cheaper to purchase than 2" filters. However, installing 1" filters takes a little more effort and the purchase of additional parts; but is still more cost effective! The installation process for each is described below.
 
-# Installing 2" filters
+# Installation process
+
+## Using 2" filters
 
 Each PMT has a 2" diameter ThorLabs SM2 lens tube which holds the IR filter, and also has external threads. 2" diameter lens tube can be purchased directly from TissueVision. Install the custom filter by screwing the 2" diameter filter into the lens tube and attaching the tube onto the PMT using the external threads. This is a relatively simple process for channel 2 where the PMT is most easily accessible. For channel 1 and 3 PMTs, the left side panel should be removed and even the back panel.
 
-# Installing 1" filters
+## Using 1" filters
 
 To install the cheaper 1" filters, you will need to purchase the following for _each_ filter you intend to install.
 * An [SM1A2](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A2) Adapter with External SM1 Threads and Internal SM2 Threads. This will attach directly to the front of each PMT.
