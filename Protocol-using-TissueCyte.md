@@ -14,9 +14,9 @@ The first step in using TissueCyte is to load the sample into the system. At thi
 * Re-screw the 0.05” screws to tighten the clamp onto the blade then fasten the microtome arm back into the system. Do not over tighten any of the screws as this can also affect alignment.
 * Take the bath containing the sample and PB, and carefully place it onto the z-stage. Push the bath back until it hits the stopper (just a superglued slide on the z-stage) and tighten the screw on the left of the stage.
 
-![protocolimg1](https://github.com/gm515/gm515.github.io/blob/master/TCsetup.jpg)
+![protocolimg1](https://github.com/gm515/gm515.github.io/blob/master/Images/TCsetup.jpg)
 
-![protocolimg2](https://github.com/gm515/gm515.github.io/blob/master/PBfillline.jpg)
+![protocolimg2](https://github.com/gm515/gm515.github.io/blob/master/Images/PBfillline.jpg)
 
 ## Aligning Sample Position for Imaging
 
@@ -30,7 +30,7 @@ Currently the sample sits completely outside any imaging range. It needs to be a
 * Next up, the position the sample so it is roughly centred underneath the objective. Now you will need laser to start emitting to help with the alignment in the next step. Be very careful with the following as the laser will be on and emitting but the enclosure will also be open. As it stands, it is safe as the only viewing angles of the laser are not directly incident into the users eyes, but caution should be taken nonetheless. In _Orchestator_ under the _Imaging_ tab, ensure the V1 value is set to 20 and change the V2 value to 4. This controls the Liquid Crystal Variable Retarder which is positioned at the end of the optical pathway outside the enclosure. The V2 value determines the power of the laser which enters the system. Lower values correspond to higher power and V2 should not be set lower than 1 V. Set the shutter state to _Open_ and visually confirm by checking the sample. There should be a visible red laser shining onto the sample.
 * The goal here is to find the stage positions which correspond to the front, back, left and right edges of your tissue sample. Use the stage control to move the stage to each of these positions. The laser light will help with this as you'll have a reference with which to gauge the position of the objective with respect to each edge. Ideally the edge position should leave a couple-hundred micron gap between the focus of the laser and the edge of the tissue itself. This is due to the stage not moving to the exact target position whenever it moves, as indicated in the output terminal by the position error value. Hence you may risk not imaging the very edge of the sample if you define the edge to be exact. At each edge position, type in the required values into the GUI program, or make a note of them. 
 
-![protocolimg3](https://github.com/gm515/gm515.github.io/blob/master/alignment.jpg)
+![protocolimg3](https://github.com/gm515/gm515.github.io/blob/master/Images/alignment.jpg)
 
 * You can now go ahead and press the _Generate Parameters_ button to calculate the required parameters for the scan. If you don't have the access to the program you can do the following to calculate what you require. Before that, check the following. The step size under the _Protocol_ tab of _Orchestrator_ should read 1054 µm for x and 999 µm for y. If this isn't the case, then change them.
  * First you want to calculate the sample width (i.e. the distance from the left-to-right edge). You can do this by calculating the difference between the left edge and right edge position. Due to the design of the software, you will then need to divide this by 2 to calculate the true distance in microns. Note this width, as it can be useful for quickly navigating around the sample, then divide through by 1054. Take the final value and round up to the nearest whole number. This is the number of tiles you require in the x direction to cover your sample width. 
