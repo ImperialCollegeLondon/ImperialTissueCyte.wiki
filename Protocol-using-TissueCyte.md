@@ -48,7 +48,7 @@ The above alignment procedure is the thorough method for declaring the imaging a
 * For each of the three channel windows that open, set the minimum and maximum values to 0 and 1000 respectively which will change the contrast settings on the image to make it clearer to see. 
 * On the piezo control
 
-![protocolimg4](https://github.com/gm515/gm515.github.io/blob/master/Images/quickalignment.pdf)
+![protocolimg4](https://github.com/gm515/gm515.github.io/blob/master/Images/quickalignment.jpg)
 
 ## Initial Image Acquisition
 
