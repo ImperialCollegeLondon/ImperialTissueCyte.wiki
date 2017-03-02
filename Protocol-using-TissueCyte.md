@@ -38,6 +38,18 @@ Currently the sample sits completely outside any imaging range. It needs to be a
  * Finally you need to calculate the distance the sample needs to move from its front-left edge in order to reach the microtome for slicing, the microtome position you found earlier. Find the difference between the left edge and the microtome x position then divide through by 2. This is the distance you need to move the stage in the x direction to reach the microtome in microns. Convert this into mm and round down to the nearest whole number. Now calculate the difference between the front edge and the microtome y position. Round the value down and convert to mm. This is the distance you need to move the stage in the y direction. At this stage, you should now have the same parameters calculated with the GUI program.
 * In _Orchestrator_, fill in the values for the required number of tiles in the x and y to cover your complete imaging area. The microtome x and y positions should be distance you need to move the sample towards the microtome. Note that the image area is defined by the number of tiles from the starting position, not the position of the stage itself. When imaging is started, the sample should be positioned onto the front-left corner, but this is covered later.
 
+## Quick Alignment
+
+The above alignment procedure is the thorough method for declaring the imaging area for TissueCyte. However, the task of alignment can be both tedious and time consuming and is technically hazardous due to the requirement to have an unshuttered class-4 laser. Depending on lighting conditions in the room, it may also be difficult to gauge the position of the laser with respect to the sample. A safer, quicker, and less tedious method of alignment can be followed provided the size of the sample is approximately known in terms of the tile imaging dimensions. For example, we find an adult mouse brain can be covered by 12 X tiles and 10 Y tiles. If you know the tile dimensions for your sample, then you can conduct the following alignment method once the sample has been aligned to the blade and imaging plane.
+
+* Move the stage such that the sample sits approximately centrally underneath the objective.
+* Close the enclosure doors and tune the laser wavelength to 780 nm. Make sure the laser is shuttered with _Orchestrator_ then unshutter the laser from the laser unit. Close the curtains.
+* In _Orchestator_, go to the _Imaging_ tab and set the shutter to automatic, confirm by clicking on _Set shutter voltages_ and set the V2 laser power to 2 V. Turn on the PMTs to an operating voltage of 700 V and click on _Continuous_ to start acquiring a live view.
+* For each of the three channel windows that open, set the minimum and maximum values to 0 and 1000 respectively which will change the contrast settings on the image to make it clearer to see. 
+* On the piezo control
+
+![protocolimg4](https://github.com/gm515/gm515.github.io/blob/master/Images/quickalignment.pdf)
+
 ## Initial Image Acquisition
 
 Now your sample should have the correct parameters required for imaging. Now is the time to fill in the details for scan you want, and for acquiring the initial images to make sure everything is correctly configured.
