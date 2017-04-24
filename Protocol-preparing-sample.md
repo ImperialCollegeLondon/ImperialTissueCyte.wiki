@@ -25,7 +25,7 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 2. Add 2.25g of agarose (Sigma, Type 1, Catalog no. A6013 or A0169) to the PB
 3. Add 0.21g of NaIO4 (Sigma, Catalogue no. S1878) to the PB and agarose
 4. Place the beaker into a fume cupboard and gently stir at room temperature for 2-3 hours
-  * Do not exceed 3 hours as the agarose will polymerise poorly
+    * Do not exceed 3 hours as the agarose will polymerise poorly
 5. Filter solution with a vacuum filter fitted with a >0.2µm filter
  * Keep the beaker used for the agarose, NAIO4 and PB mixing to one side
 6. Gently release the pressure from the vacuum filter and re-tighten, then pour 50mL of PB into the mixing beaker
