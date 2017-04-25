@@ -8,7 +8,7 @@ There are several pieces of software which are capable of viewing large numbers 
 * [Vaa3D](http://www.alleninstitute.org/what-we-do/brain-science/research/products-tools/vaa3d/) - For 3D visualisations and rotation videos, Vaa3D is a simple and memory efficient tool. There is however a 2GB limit on the size of data files which can be opened. It is therefore used in conjunction with ImageJ/Fiji to downsample the image data and make any required processing and cosmetic changes, before loading the image data into Vaa3D.
 * [Adobe Illustrator/Photoshop](http://www.adobe.com/uk/) - For figure generation, Adobe Illustrator and Photoshop are preferred.
 
-## Other software to be aware of
+## Other notable software
 
-* [Arivis Vision4D](https://www.arivis.com/en/imaging-science/arivis-vision4d) - The large image file sizes can be very demanding for almost all conventional workstations. Arivis Vision4D is a modular software package which boasts the ability to load almost unlimited file sizes irrespective of the available RAM.
+* [arivis Vision4D](https://www.arivis.com/en/imaging-science/arivis-vision4d) - The large image file sizes can be very demanding for almost all conventional workstations. Arivis Vision4D is a modular software package which boasts the ability to load almost unlimited file sizes irrespective of the available RAM.
 
