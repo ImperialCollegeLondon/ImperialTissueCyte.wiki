@@ -2,5 +2,5 @@ In theory, TissueCyte is capable of exciting any fluorescent molecule. However, 
 
 As searching for two-photon excitation and emission spectra can be tiresome, below is a list of potential sources which lists spectral properties for a range of fluorescent molecules for two-photon configurations.
 
-* [Drobizhev, Mikhail et al. "Two-Photon Absorption Properties Of Fluorescent Proteins". Nature Methods (2011)](http://www.nature.com/nmeth/journal/v8/n5/full/nmeth.1596.html)
-* 
+* [Drobizhev, Mikhail et al. "Two-Photon Absorption Properties Of Fluorescent Proteins". Nature Methods (2011)](http://www.nature.com/nmeth/journal/v8/n5/full/nmeth.1596.html) - Provides figures of two-photon cross sections and emissions for a range of different fluorescent proteins including mCherry.
+* [Cornell University](http://www.drbio.cornell.edu/cross_sections.html) - Provides a list of two-photon cross sections for a range of common fluorophores.
