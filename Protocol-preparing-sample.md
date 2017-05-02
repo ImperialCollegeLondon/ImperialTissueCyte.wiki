@@ -72,6 +72,7 @@ The sample is embedded in 4.5% agarose to help the tissue retain its shape and a
 6. When the agarose reaches 60-65°C, gently pour it into the mould, covering the brain completely
     * Avoid pouring directly onto the brain itself and instead pour along one edge so as to not knock the brain over
     * If the brain is knocked over, quickly use the tweezers to stand it back up again before the agarose begins to cool
+    * To stop air bubbles from tilting the sample, push the sample down gently with tweezers straight after pouring in the agarose
 7. Let the agarose cool (takes roughly half and hour) then gently tear the edges of the mould to easily remove the agarose block
     * As the agarose cools it should solidify and turn cloudy
 8. Place the block into a container and cover with sodium borohydride - borate solution
