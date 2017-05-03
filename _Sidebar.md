@@ -5,9 +5,9 @@
 * [The TissueCyte system](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/The-TissueCyte-system)
 
 ## Protocols
-* [Protocol preparing sample](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-preparing-sample)
-* [Protocol using TissueCyte](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-using-TissueCyte)
-* [Protocol stitching](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-stitching)
+* [Preparing sample](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-preparing-sample)
+* [Using TissueCyte](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-using-TissueCyte)
+* [Stitching pipeline](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Protocol-stitching)
 
 ## Modifications
 * [Data storage](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Data-storage)
