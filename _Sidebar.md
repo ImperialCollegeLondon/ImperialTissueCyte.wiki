@@ -19,7 +19,7 @@
 
 ## Data analysis
 * [Data visualisation](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Data-visualisation)
-* [Using aMAP](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Using-aMAP)
+* [Registration using aMAP](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Registration-using-aMAP)
 
 ## Other
 * [Code](https://github.com/ImperialCollegeLondon/ImperialTissueCyte/wiki/Code)
