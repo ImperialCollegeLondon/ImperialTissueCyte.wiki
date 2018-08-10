@@ -1,5 +1,11 @@
 # TissueCyte 1000 Operating Protocol
 
+This protocol details the operation of TissueCyte 1000. It is designed to be as detailed as possible such that anyone can follow the protocol with minimal experience. However, due to the nature of the system, you will find the experience of operating the rig much nicer if you develop your own workflow and use the steps below as a guide for what you need to accomplish at each point of the protocol. 
+
+In light of that, make note of the following things to be cautious about. 
+* Be weary that there is no way to stop the stage movement when it is in motion. Hence, you should be careful when moving the stage up in the z direction to avoid colliding your sample into the objective of the microtome blade. Furthermore, if using the cooling system, be aware of where the inlet and outlet connections for the cooling coil (the component that sits in the bath itself) are, with respect to the mounts/fixtures for the objective. You do not want to position the bath on the stage so the cooling coil inlet and outlet can easily collide with the mounts/fixtures. If you align the sample and bath with the objective and blade after referencing the stage, there should be enough room for the coil.
+* The PMTs are highly sensitive so ensure that they are not exposed to external light at any point. Turn off the PMT's when you aren't using the imaging services, and make sure they are off if you open the curtains.
+
 ## Loading Sample into System
 
 The first step in using TissueCyte is to load the sample into the system. At this stage, the tissue sample should already be embedded in agarose, undergone the cross-linking procedure with sodium borohydride borate buffer (or just left in PB).
@@ -13,7 +19,8 @@ Optional start if cooling:
 * Take a 0.05” screwdriver and carefully undo the screws at the back of the clamp which holds the blade. The screws do not take a lot to unfasten and they are also very small so be careful to avoid dropping the screws. Instead, make small turns such that the clamp can be opened without fully removing the screws themselves.
 * Take a single blade, make sure you just have a single blade as two blades can easily be stuck together and this will destroy your sample as they will tear the agarose apart, and position the blade into the clamp pushing it back until the blade is flush with the back of the clamp.
 * Re-screw the 0.05” screws to tighten the clamp onto the blade then fasten the microtome arm back into the system. Do not over tighten any of the screws as this can also affect alignment.
-* Take the bath containing the sample and place it onto the z-stage. If you are cooling, take the cooling coil and place it into the bath so it clips underneath the black fastener which should be on the far side of the bath. Push the bath back until the sample is roughly in line with the objective and blade, and tighten the screw on the left of the stage.
+* Take the bath containing the sample and place it onto the z-stage. If you are cooling, take the cooling coil and place it into the bath so it clips underneath the black fastener which should be on the far side of the bath. Push the bath back until the sample is roughly in line (from the side view) with the objective and blade, and tighten the screw on the left of the stage.
+* Take the PB and fill the bath up to the green tape fill line. Try to pour the PB such that you don't get a lot of bubbles underneath the sample slide.
 
 ![protocolimg1](https://github.com/gm515/gm515.github.io/blob/master/Images/TCsetup.jpg)
 
